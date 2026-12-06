@@ -232,15 +232,15 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
 ## 🧭 Çalışma Yaklaşımım
 
 <p align="center">
-  <img src="https://img.shields.io/badge/1-%C4%B0htiya%C3%A7%20Analizi-0E7490?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%F0%9F%94%8D-Analiz-0E7490?style=for-the-badge" />
   ➜
-  <img src="https://img.shields.io/badge/2-Teknik%20Tasar%C4%B1m-1D4ED8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%F0%9F%A7%A9-Tasar%C4%B1m-1D4ED8?style=for-the-badge" />
   ➜
-  <img src="https://img.shields.io/badge/3-Katmanl%C4%B1%20Geli%C5%9Ftirme-4338CA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F-Geli%C5%9Ftirme-4338CA?style=for-the-badge" />
   ➜
-  <img src="https://img.shields.io/badge/4-Yay%C4%B1nlama-6D28D9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%F0%9F%9A%80-Yay%C4%B1n-6D28D9?style=for-the-badge" />
   ➜
-  <img src="https://img.shields.io/badge/5-Log%20ve%20%C4%B0zleme-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%F0%9F%93%88-%C4%B0zleme-0F766E?style=for-the-badge" />
 </p>
 
 - **Analiz:** İhtiyacı analiz edip uygulanabilir bir teknik çözüm ve iş akışı çıkarırım.
