@@ -23,7 +23,7 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
 <table>
   <tr>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=cs,dotnet" height="40"/><br/><sub><b>ODAK</b></sub><br/>C# / .NET</td>
-    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=postman,blazor" height="40"/><br/><sub><b>UYGULAMA</b></sub><br/>API & Web</td>
+    <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=postman,react" height="40"/><br/><sub><b>UYGULAMA</b></sub><br/>API & Web</td>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=postgres" height="40"/><br/><sub><b>VERİ</b></sub><br/>SQL & PostgreSQL</td>
     <td align="center" width="25%"><img src="https://skillicons.dev/icons?i=linux,nginx" height="40"/><br/><sub><b>ÜRETİM</b></sub><br/>Linux & Nginx</td>
   </tr>
@@ -42,6 +42,7 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
     <td><b>⚙️ .NET & Backend</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=dotnet" />
+      <br/>
       <img src="https://img.shields.io/badge/.NET%208+-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
       <img src="https://img.shields.io/badge/ASP.NET%20MVC-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white" />
       <img src="https://img.shields.io/badge/REST%20API-0EA5E9?style=for-the-badge&logo=fastapi&logoColor=white" />
@@ -52,7 +53,9 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
   <tr>
     <td><b>🎨 Frontend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=blazor,react,tailwind,bootstrap" />
+      <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" />
+      <br/>
+      <img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white" />
       <img src="https://img.shields.io/badge/MudBlazor-594AE2?style=for-the-badge&logo=blazor&logoColor=white" />
     </td>
   </tr>
@@ -60,6 +63,7 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
     <td><b>🗄️ Veritabanı</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=postgres" />
+      <br/>
       <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
       <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
     </td>
@@ -68,6 +72,7 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
     <td><b>🛒 CMS & E-ticaret</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=wordpress" />
+      <br/>
       <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" />
     </td>
   </tr>
@@ -79,8 +84,9 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
     <td><b>🔌 Elektronik & Prototip</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=arduino" />
+      <br/>
       <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
-      <img src="https://img.shields.io/badge/NFC-0F172A?style=for-the-badge&logo=nfc&logoColor=white" />
+      <img src="https://img.shields.io/badge/NFC-1E40AF?style=for-the-badge&logo=nfc&logoColor=white" />
       <img src="https://img.shields.io/badge/Kablosuz%20%C5%9Earj-16A34A?style=for-the-badge&logo=lightning&logoColor=white" />
       <img src="https://img.shields.io/badge/3D%20Bask%C4%B1-00AE42?style=for-the-badge&logo=bambulab&logoColor=white" />
     </td>
@@ -164,14 +170,14 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
       <p>Taksi ve esnaf kullanımına yönelik POS çözümünün backend ve yönetim tarafı. Ödeme işlemleri, iş kuralları, raporlama, entegrasyon akışları ve operasyon ekranları.</p>
       <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
       <img src="https://img.shields.io/badge/REST%20API-0EA5E9?style=flat-square" />
-      <img src="https://img.shields.io/badge/%C3%96deme%20Entegrasyonu-0F172A?style=flat-square" />
+      <img src="https://img.shields.io/badge/%C3%96deme%20Entegrasyonu-1E40AF?style=flat-square" />
       <img src="https://img.shields.io/badge/Raporlama-334155?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h3>🛵 Kurye Operasyon Platformu</h3>
       <p>Kurye operasyonları için yönetim paneli ve mobil uygulama planlaması. Sipariş/kurye süreçleri, kullanıcı rolleri, ürün kapsamı ve backend mimarisi.</p>
       <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-      <img src="https://img.shields.io/badge/Rol%20Y%C3%B6netimi-0F172A?style=flat-square" />
+      <img src="https://img.shields.io/badge/Rol%20Y%C3%B6netimi-1E40AF?style=flat-square" />
       <img src="https://img.shields.io/badge/%C3%9Cr%C3%BCn%20Kapsam%C4%B1-334155?style=flat-square" />
     </td>
   </tr>
@@ -180,14 +186,14 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
       <h3>💍 Kuyumculuk / Fiyat Takip Uygulaması</h3>
       <p>.NET ve Blazor tabanlı katmanlı mimari. UI, Business ve Data Access ayrımı, harici veri sağlayıcı API'lerinden fiyat verisi alma.</p>
       <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" />
-      <img src="https://img.shields.io/badge/Katmanl%C4%B1%20Mimari-0F172A?style=flat-square" />
+      <img src="https://img.shields.io/badge/Katmanl%C4%B1%20Mimari-1E40AF?style=flat-square" />
       <img src="https://img.shields.io/badge/Harici%20API-0EA5E9?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h3>🍽️ Akıllı Restoran Masa Ürünü</h3>
       <p>QR/NFC menü, değerlendirme bağlantıları ve kablosuz şarjı bir araya getiren fiziksel ürün. ESP32 elektronik, güç yönetimi, 3D baskı gövde, web/API yazılımı ve üretim süreci.</p>
       <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
-      <img src="https://img.shields.io/badge/NFC%20%2F%20QR-0F172A?style=flat-square" />
+      <img src="https://img.shields.io/badge/NFC%20%2F%20QR-1E40AF?style=flat-square" />
       <img src="https://img.shields.io/badge/3D%20Bask%C4%B1-00AE42?style=flat-square" />
       <img src="https://img.shields.io/badge/Web%20%2F%20API-0EA5E9?style=flat-square" />
     </td>
@@ -197,7 +203,7 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
       <h3>📡 Webhook ve Operasyonel Veri Ekranı</h3>
       <p>Webhook ile gelen verileri veritabanına yazmadan anlık olarak ekranda gösterme. HTTP metotları, endpoint yapılandırması ve veri gösterimi sorunlarının analizi.</p>
       <img src="https://img.shields.io/badge/Webhook-0EA5E9?style=flat-square" />
-      <img src="https://img.shields.io/badge/HTTP-0F172A?style=flat-square" />
+      <img src="https://img.shields.io/badge/HTTP-1E40AF?style=flat-square" />
       <img src="https://img.shields.io/badge/Canl%C4%B1%20Veri-334155?style=flat-square" />
     </td>
     <td width="50%" valign="top">
@@ -225,14 +231,17 @@ C# ve .NET ekosisteminde **backend ağırlıklı** çalışan bir yazılım geli
 
 ## 🧭 Çalışma Yaklaşımım
 
-```mermaid
-flowchart LR
-    A["🔍 İhtiyaç Analizi"] --> B["🧩 Teknik Tasarım"]
-    B --> C["⚙️ Katmanlı Geliştirme"]
-    C --> D["🚀 Yayınlama"]
-    D --> E["📈 Log ve İzleme"]
-    E -.-> A
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/1-%C4%B0htiya%C3%A7%20Analizi-0E7490?style=for-the-badge" />
+  ➜
+  <img src="https://img.shields.io/badge/2-Teknik%20Tasar%C4%B1m-1D4ED8?style=for-the-badge" />
+  ➜
+  <img src="https://img.shields.io/badge/3-Katmanl%C4%B1%20Geli%C5%9Ftirme-4338CA?style=for-the-badge" />
+  ➜
+  <img src="https://img.shields.io/badge/4-Yay%C4%B1nlama-6D28D9?style=for-the-badge" />
+  ➜
+  <img src="https://img.shields.io/badge/5-Log%20ve%20%C4%B0zleme-0F766E?style=for-the-badge" />
+</p>
 
 - **Analiz:** İhtiyacı analiz edip uygulanabilir bir teknik çözüm ve iş akışı çıkarırım.
 - **İzleme:** Sorunları log, API yanıtı ve veritabanı kayıtları üzerinden takip ederim.
