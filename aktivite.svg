@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="vurgu" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="alan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .baslik { fill: #e2e8f0; font-size: 17px; font-weight: 700; }
+    .etiket { fill: #94a3b8; font-size: 12.5px; }
+    .deger { fill: #e2e8f0; font-size: 22px; font-weight: 700; }
+    .kucuk { fill: #94a3b8; font-size: 11px; }
+    .gir { opacity: 0; animation: gir 0.6s ease-out forwards; }
+    @keyframes gir { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+  <rect x="0.5" y="0.5" width="999" height="259" rx="14" fill="#0d1117" stroke="#1e293b"/>
+  <rect x="0.5" y="0.5" width="999" height="4" rx="2" fill="url(#vurgu)"/>
+  <text x="24" y="38" class="baslik">Son 60 Günlük Aktivite</text>
+  <text x="976" y="38" class="etiket" text-anchor="end">4 katkı</text>
+  <line x1="48" y1="70.0" x2="976" y2="70.0" stroke="#1e293b" stroke-dasharray="3 4"/>
+  <text x="38" y="74.0" class="kucuk" text-anchor="end">4</text>
+  <line x1="48" y1="106.5" x2="976" y2="106.5" stroke="#1e293b" stroke-dasharray="3 4"/>
+  <text x="38" y="110.5" class="kucuk" text-anchor="end">3</text>
+  <line x1="48" y1="143.0" x2="976" y2="143.0" stroke="#1e293b" stroke-dasharray="3 4"/>
+  <text x="38" y="147.0" class="kucuk" text-anchor="end">2</text>
+  <line x1="48" y1="179.5" x2="976" y2="179.5" stroke="#1e293b" stroke-dasharray="3 4"/>
+  <text x="38" y="183.5" class="kucuk" text-anchor="end">1</text>
+  <line x1="48" y1="216.0" x2="976" y2="216.0" stroke="#1e293b" stroke-dasharray="3 4"/>
+  <text x="38" y="220.0" class="kucuk" text-anchor="end">0</text>
+  <polygon points="48,216 48.0,216.0 63.7,216.0 79.5,216.0 95.2,216.0 110.9,216.0 126.6,216.0 142.4,216.0 158.1,216.0 173.8,216.0 189.6,216.0 205.3,216.0 221.0,216.0 236.7,216.0 252.5,216.0 268.2,216.0 283.9,216.0 299.7,216.0 315.4,216.0 331.1,216.0 346.8,216.0 362.6,216.0 378.3,216.0 394.0,216.0 409.8,216.0 425.5,216.0 441.2,216.0 456.9,216.0 472.7,216.0 488.4,216.0 504.1,216.0 519.9,216.0 535.6,216.0 551.3,216.0 567.1,216.0 582.8,216.0 598.5,216.0 614.2,216.0 630.0,216.0 645.7,216.0 661.4,216.0 677.2,216.0 692.9,216.0 708.6,216.0 724.3,216.0 740.1,216.0 755.8,216.0 771.5,216.0 787.3,216.0 803.0,216.0 818.7,216.0 834.4,216.0 850.2,216.0 865.9,216.0 881.6,70.0 897.4,216.0 913.1,216.0 928.8,216.0 944.5,216.0 960.3,216.0 976.0,216.0 976,216" fill="url(#alan)"/>
+  <polyline points="48.0,216.0 63.7,216.0 79.5,216.0 95.2,216.0 110.9,216.0 126.6,216.0 142.4,216.0 158.1,216.0 173.8,216.0 189.6,216.0 205.3,216.0 221.0,216.0 236.7,216.0 252.5,216.0 268.2,216.0 283.9,216.0 299.7,216.0 315.4,216.0 331.1,216.0 346.8,216.0 362.6,216.0 378.3,216.0 394.0,216.0 409.8,216.0 425.5,216.0 441.2,216.0 456.9,216.0 472.7,216.0 488.4,216.0 504.1,216.0 519.9,216.0 535.6,216.0 551.3,216.0 567.1,216.0 582.8,216.0 598.5,216.0 614.2,216.0 630.0,216.0 645.7,216.0 661.4,216.0 677.2,216.0 692.9,216.0 708.6,216.0 724.3,216.0 740.1,216.0 755.8,216.0 771.5,216.0 787.3,216.0 803.0,216.0 818.7,216.0 834.4,216.0 850.2,216.0 865.9,216.0 881.6,70.0 897.4,216.0 913.1,216.0 928.8,216.0 944.5,216.0 960.3,216.0 976.0,216.0" fill="none" stroke="url(#vurgu)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3000" stroke-dashoffset="3000"><animate attributeName="stroke-dashoffset" from="3000" to="0" dur="1.6s" fill="freeze"/></polyline>
+  <circle cx="881.6" cy="70.0" r="3" fill="#0d1117" stroke="#06b6d4" stroke-width="2"/>
+  <text x="48.0" y="238" class="kucuk" text-anchor="middle">14.10</text>
+  <text x="158.1" y="238" class="kucuk" text-anchor="middle">21.10</text>
+  <text x="268.2" y="238" class="kucuk" text-anchor="middle">28.10</text>
+  <text x="378.3" y="238" class="kucuk" text-anchor="middle">04.11</text>
+  <text x="488.4" y="238" class="kucuk" text-anchor="middle">11.11</text>
+  <text x="598.5" y="238" class="kucuk" text-anchor="middle">18.11</text>
+  <text x="708.6" y="238" class="kucuk" text-anchor="middle">25.11</text>
+  <text x="818.7" y="238" class="kucuk" text-anchor="middle">02.12</text>
+  <text x="928.8" y="238" class="kucuk" text-anchor="middle">09.12</text>
+</svg>
